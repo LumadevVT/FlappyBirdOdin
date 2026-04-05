@@ -1,0 +1,13 @@
+{
+	"$schema": "https://raw.githubusercontent.com/DanielGavin/ols/refs/tags/dev-2026-02/misc/ols.schema.json",
+	"collections": [{ "name": "game", "path": "game" }],
+	"enable_hover": true,
+	"enable_snippets": true,
+	"enable_procedure_snippet": true,
+	"enable_completion_matching": true,
+	"enable_references": true,
+	"enable_document_symbols": true,
+	"enable_format": true,
+	"enable_document_links": true,
+	"enable_overload_resolution": true
+}
